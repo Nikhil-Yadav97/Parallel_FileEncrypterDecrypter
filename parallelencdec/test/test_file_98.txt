@@ -1,0 +1,3 @@
+This is test file number 98 for encryption/decryption testing.
+Content: Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+Random data: 54
